@@ -1,0 +1,114 @@
+﻿@{
+    ViewData["Title"] = "Admin Space";
+}
+
+<div class="container mt-4">
+    <div class="text-center mb-5">
+        <h1 class="display-4">Admin Space</h1>
+        <p class="lead">Welcome to the administration area of the meal management system.</p>
+    </div>
+
+    <div class="mb-5">
+        <h3 class="mb-4">Admin Statistics</h3>
+
+        <div class="row">
+            <div class="col-md-4 mb-3">
+                <div class="border rounded p-3 shadow-sm">
+                    <h5>Total Meals</h5>
+                    <h2>@ViewData["TotalMeals"]</h2>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="border rounded p-3 shadow-sm">
+                    <h5>Total Menus</h5>
+                    <h2>@ViewData["TotalMenus"]</h2>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="border rounded p-3 shadow-sm">
+                    <h5>Total Students</h5>
+                    <h2>@ViewData["TotalStudents"]</h2>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="border rounded p-3 shadow-sm">
+                    <h5>Total Reservations</h5>
+                    <h2>@ViewData["TotalReservations"]</h2>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="border rounded p-3 shadow-sm">
+                    <h5>Confirmed Reservations</h5>
+                    <h2>@ViewData["ConfirmedReservations"]</h2>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="border rounded p-3 shadow-sm">
+                    <h5>Not Confirmed Reservations</h5>
+                    <h2>@ViewData["NotConfirmedReservations"]</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="mb-5">
+        <h3 class="mb-4">Administration Modules</h3>
+
+        <div class="row">
+            <div class="col-md-6 mb-3">
+                <div class="border rounded p-3 shadow-sm">
+                    <h5>Meals Management</h5>
+                    <p>Manage all meals available in the system.</p>
+                    <a class="btn btn-campus" asp-controller="Meals" asp-action="Index">Open Meals</a>
+                </div>
+            </div>
+
+            <div class="col-md-6 mb-3">
+                <div class="border rounded p-3 shadow-sm">
+                    <h5>Menus Management</h5>
+                    <p>Create and manage daily menus and capacities.</p>
+                    <a class="btn btn-campus" asp-controller="Menus" asp-action="Index">Open Menus</a>
+                </div>
+            </div>
+
+            <div class="col-md-6 mb-3">
+                <div class="border rounded p-3 shadow-sm">
+                    <h5>Students Management</h5>
+                    <p>Manage student records and information.</p>
+                    <a class="btn btn-campus" asp-controller="Students" asp-action="Index">Open Students</a>
+                </div>
+            </div>
+
+            <div class="col-md-6 mb-3">
+                <div class="border rounded p-3 shadow-sm">
+                    <h5>Reservations Management</h5>
+                    <p>View and monitor all reservations in the system.</p>
+                    <a class="btn btn-campus" asp-controller="Reservations" asp-action="Index">Open Reservations</a>
+                </div>
+            </div>
+            <div class="col-md-6 mb-3">
+                <div class="border rounded p-3 shadow-sm">
+                    <h5>Role Management</h5>
+                    <p>Assign roles to existing users.</p>
+                    <a class="btn btn-campus" asp-controller="Admin" asp-action="AssignRole">Assign Role</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6 mb-3">
+        <div class="border rounded p-3 shadow-sm">
+            <h5>Feedback Consultation</h5>
+            <p>Consult all feedback submitted by students.</p>
+            <a class="btn btn-campus" asp-controller="Feedbacks" asp-action="AdminIndex">Open Feedbacks</a>
+        </div>
+    </div>
+    <div class="mt-4">
+        <a class="btn btn-outline-secondary" asp-controller="Home" asp-action="Index">Back to Home</a>
+    </div>
+</div>

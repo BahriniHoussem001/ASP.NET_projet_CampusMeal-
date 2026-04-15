@@ -1,0 +1,75 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="home-hero text-white d-flex align-items-center justify-content-center">
+    <div class="hero-overlay"></div>
+    <div class="hero-content text-center">
+        <h1 class="display-4 fw-bold">University Residence Meal Management System</h1>
+        <p class="lead">Welcome to the application for managing meals, menus, students, and reservations.</p>
+        <a class="btn btn-light me-2" asp-controller="Admin" asp-action="Index">Admin Space</a>
+        <a class="btn btn-outline-light me-2" asp-controller="Agent" asp-action="Index">Agent Space</a>
+        <a class="btn btn-outline-light" asp-controller="Student" asp-action="Index">Student Space</a>
+    </div>
+</div>
+
+<div class="container mt-5">
+    <div class="row g-4">
+        <div class="col-md-3">
+            <div class="card shadow-sm h-100 text-center">
+                <div class="card-body">
+                    <h5 class="card-title">Total Meals</h5>
+                    <h2>@ViewData["TotalMeals"]</h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card shadow-sm h-100 text-center">
+                <div class="card-body">
+                    <h5 class="card-title">Total Menus</h5>
+                    <h2>@ViewData["TotalMenus"]</h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card shadow-sm h-100 text-center">
+                <div class="card-body">
+                    <h5 class="card-title">Total Students</h5>
+                    <h2>@ViewData["TotalStudents"]</h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card shadow-sm h-100 text-center">
+                <div class="card-body">
+                    <h5 class="card-title">Total Reservations</h5>
+                    <h2>@ViewData["TotalReservations"]</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    @if (User.Identity != null && User.Identity.IsAuthenticated && User.IsInRole("Admin"))
+    {
+        <div class="mt-5">
+            <h3 class="mb-4">General Navigation</h3>
+            <div class="row g-3">
+                <div class="col-md-3">
+                    <a class="btn btn-campus w-100" asp-controller="Meals" asp-action="Index">Meals Management</a>
+                </div>
+                <div class="col-md-3">
+                    <a class="btn btn-campus w-100" asp-controller="Menus" asp-action="Index">Menus Management</a>
+                </div>
+                <div class="col-md-3">
+                    <a class="btn btn-campus w-100" asp-controller="Reservations" asp-action="Index">Reservations Management</a>
+                </div>
+                <div class="col-md-3">
+                    <a class="btn btn-campus w-100" asp-controller="Students" asp-action="Index">Students Management</a>
+                </div>
+            </div>
+        </div>
+    }
+</div>

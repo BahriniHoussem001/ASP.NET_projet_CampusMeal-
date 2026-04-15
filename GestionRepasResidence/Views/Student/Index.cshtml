@@ -1,0 +1,80 @@
+﻿@{
+    ViewData["Title"] = "Student Space";
+}
+
+<div class="container mt-4">
+    <div class="text-center mb-5">
+        <h1 class="display-4">Student Space</h1>
+        <p class="lead">Welcome to the student area of the meal management system.</p>
+    </div>
+
+    <div class="mb-5">
+        <h3 class="mb-4">Student Overview</h3>
+
+        <div class="row">
+            <div class="col-md-4 mb-3">
+                <div class="border rounded p-3 shadow-sm">
+                    <h5>Total Menus</h5>
+                    <h2>@ViewData["TotalMenus"]</h2>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="border rounded p-3 shadow-sm">
+                    <h5>Available Menus</h5>
+                    <h2>@ViewData["AvailableMenus"]</h2>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="border rounded p-3 shadow-sm">
+                    <h5>Total Reservations</h5>
+                    <h2>@ViewData["TotalReservations"]</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="mb-5">
+        <h3 class="mb-4">Student Modules</h3>
+
+        <div class="row">
+            <div class="col-md-4 mb-3">
+                <div class="border rounded p-3 shadow-sm">
+                    <h5>Available Menus</h5>
+                    <p>Browse menus and check availability.</p>
+                    <a class="btn btn-campus" asp-controller="Student" asp-action="Menus">Open Menus</a>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="border rounded p-3 shadow-sm">
+                    <h5>Make a Reservation</h5>
+                    <p>Create a reservation for an available menu.</p>
+                    <a class="btn btn-campus" asp-controller="Student" asp-action="CreateReservation">Reserve Now</a>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="border rounded p-3 shadow-sm">
+                    <h5>My Reservations</h5>
+                    <p>View reservations and cancel them if allowed.</p>
+                    <a class="btn btn-campus" asp-controller="Student" asp-action="Reservations">Open Reservations</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="col-md-6 mb-3">
+        <div class="border rounded p-3 shadow-sm">
+            <h5>My Feedbacks</h5>
+            <p>Create, view, update and delete your feedbacks.</p>
+            <a class="btn btn-campus" asp-controller="Feedbacks" asp-action="Index">Open Feedbacks</a>
+        </div>
+    </div>
+    <div class="mt-4">
+        <a class="btn btn-outline-secondary" asp-controller="Home" asp-action="Index">Back to Home</a>
+    </div>
+   
+</div>

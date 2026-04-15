@@ -1,0 +1,88 @@
+﻿@model IEnumerable<GestionRepasResidence.Models.Reservation>
+
+@{
+    ViewData["Title"] = "My Reservations";
+}
+
+<div class="container mt-4">
+    <div class="mb-4">
+        <h1>My Reservations</h1>
+        <p>View your reservations, check their status, and cancel them if allowed.</p>
+    </div>
+
+    @if (TempData["DeleteError"] != null)
+    {
+        <div class="alert alert-danger">
+            @TempData["DeleteError"]
+        </div>
+    }
+
+    @if (TempData["DeleteSuccess"] != null)
+    {
+        <div class="alert alert-success">
+            @TempData["DeleteSuccess"]
+        </div>
+    }
+
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Reservation Date</th>
+                <th>Menu Date</th>
+                <th>Meal</th>
+                <th>Presence Status</th>
+                <th>Cancellation Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                bool canCancel = item.Menu != null && item.Menu.DateMenu.Date >= DateTime.Now.Date;
+
+                <tr>
+                    <td>@item.DateReservation</td>
+                    <td>@item.Menu?.DateMenu</td>
+                    <td>@item.Menu?.Meal?.Name</td>
+                    <td>
+                        @if (item.PresenceConfirmed)
+                        {
+                            <span>Confirmed</span>
+                        }
+                        else
+                        {
+                            <span>Not Confirmed</span>
+                        }
+                    </td>
+                    <td>
+                        @if (canCancel)
+                        {
+                            <span>Allowed</span>
+                        }
+                        else
+                        {
+                            <span>Not Allowed</span>
+                        }
+                    </td>
+                    <td>
+                        @if (canCancel)
+                        {
+                            <a class="btn btn-sm btn-danger"
+                               asp-controller="Reservations"
+                               asp-action="Delete"
+                               asp-route-id="@item.ReservationId">
+                                Cancel
+                            </a>
+                        }
+                        else
+                        {
+                            <span>No Action</span>
+                        }
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <a class="btn btn-outline-secondary" asp-controller="Student" asp-action="Index">Back to Student Space</a>
+</div>

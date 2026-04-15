@@ -1,0 +1,64 @@
+﻿@model GestionRepasResidence.Models.Menu
+
+@{
+    ViewData["Title"] = "Create Menu";
+}
+
+<h1>Create Menu</h1>
+
+<h4>Menu</h4>
+<hr />
+
+@if (TempData["CreateMealSuccess"] != null)
+{
+    <div class="alert alert-success">
+        @TempData["CreateMealSuccess"]
+    </div>
+}
+
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="Create" method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="form-group mb-3">
+                <label asp-for="DateMenu" class="control-label"></label>
+                <input asp-for="DateMenu" class="form-control" />
+                <span asp-validation-for="DateMenu" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="CapaciteMax" class="control-label"></label>
+                <input asp-for="CapaciteMax" class="form-control" />
+                <span asp-validation-for="CapaciteMax" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="MealId" class="control-label">Meal</label>
+                <select asp-for="MealId" class="form-control" asp-items="ViewBag.MealId"></select>
+                <span asp-validation-for="MealId" class="text-danger"></span>
+            </div>
+
+            
+
+            <div class="form-group mt-4 d-flex flex-wrap gap-2">
+                <input type="submit" value="Create Menu" class="btn btn-campus" />
+
+                <a class="btn btn-outline-secondary" asp-action="Index">Back to List</a>
+
+                <a class="btn btn-campus" asp-controller="Meals" asp-action="Create" asp-route-returnUrl="@Url.Action("Create", "Menus")">
+                    Create New Meal
+                </a>
+            </div>
+
+           
+        </form>
+        
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

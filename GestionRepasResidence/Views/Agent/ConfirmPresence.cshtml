@@ -1,0 +1,51 @@
+﻿@model GestionRepasResidence.Models.Reservation
+
+@{
+    ViewData["Title"] = "Confirm Presence";
+}
+
+<div class="container mt-4">
+    <div class="mb-4">
+        <h1>Confirm Presence</h1>
+        <p>Update the presence status of the selected reservation.</p>
+    </div>
+
+    <div class="card shadow-sm p-4">
+        <dl class="row">
+            <dt class="col-sm-3">Reservation Date</dt>
+            <dd class="col-sm-9">@Model.DateReservation</dd>
+
+            <dt class="col-sm-3">Student</dt>
+            <dd class="col-sm-9">@Model.Student?.Nom @Model.Student?.Prenom</dd>
+
+            <dt class="col-sm-3">Menu Date</dt>
+            <dd class="col-sm-9">@Model.Menu?.DateMenu</dd>
+
+            <dt class="col-sm-3">Current Status</dt>
+            <dd class="col-sm-9">
+                @if (Model.PresenceConfirmed)
+                {
+                    <span>Confirmed</span>
+                }
+                else
+                {
+                    <span>Not Confirmed</span>
+                }
+            </dd>
+        </dl>
+
+        <form asp-action="ConfirmPresence" method="post">
+            <input type="hidden" name="id" value="@Model.ReservationId" />
+
+            <div class="form-check mb-3">
+                <input class="form-check-input" type="checkbox" id="presenceConfirmed" name="presenceConfirmed" value="true" @(Model.PresenceConfirmed ? "checked" : "") />
+                <label class="form-check-label" for="presenceConfirmed">
+                    Presence Confirmed
+                </label>
+            </div>
+
+            <button type="submit" class="btn btn-campus">Save</button>
+            <a class="btn btn-outline-secondary" asp-controller="Agent" asp-action="Reservations">Back to Agent Reservations</a>
+        </form>
+    </div>
+</div>

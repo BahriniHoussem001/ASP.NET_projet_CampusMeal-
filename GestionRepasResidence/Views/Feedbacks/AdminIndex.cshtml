@@ -1,0 +1,49 @@
+﻿@model IEnumerable<GestionRepasResidence.Models.Feedback>
+
+@{
+    ViewData["Title"] = "Student Feedbacks";
+}
+
+<div class="container mt-4">
+    <div class="text-center mb-4">
+        <h1 class="display-5">Student Feedbacks</h1>
+        <p class="lead">Consult all feedback submitted by students.</p>
+    </div>
+
+    <table class="table table-bordered table-striped">
+        <thead class="table-light">
+            <tr>
+                <th>
+                    @Html.DisplayNameFor(model => model.Commentaire)
+                </th>
+                <th>
+                    @Html.DisplayNameFor(model => model.DateFeedback)
+                </th>
+                <th>
+                    Student
+                </th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.Commentaire)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.DateFeedback)
+                    </td>
+                    <td>
+                        @item.Student?.Nom @item.Student?.Prenom
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <div class="mt-4">
+        <a class="btn btn-outline-secondary" asp-controller="Admin" asp-action="Index">Back to Admin Space</a>
+    </div>
+
+</div>

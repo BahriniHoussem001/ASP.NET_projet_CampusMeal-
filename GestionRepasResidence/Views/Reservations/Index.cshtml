@@ -1,0 +1,99 @@
+﻿@model IEnumerable<GestionRepasResidence.Models.Reservation>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<p>Total Reservations: @ViewData["TotalReservations"]</p>
+<p>Confirmed Reservations: @ViewData["ConfirmedReservations"]</p>
+<p>Not Confirmed Reservations: @ViewData["NotConfirmedReservations"]</p>
+<p>
+    <a asp-action="Index">All</a> |
+    <a asp-action="Index" asp-route-filter="confirmed">Confirmed</a> |
+    <a asp-action="Index" asp-route-filter="notconfirmed">Not Confirmed</a>
+</p>
+@if (TempData["DeleteError"] != null)
+{
+    <div class="alert alert-danger">
+        @TempData["DeleteError"]
+    </div>
+}
+
+@if (TempData["DeleteSuccess"] != null)
+{
+    <div class="alert alert-success">
+        @TempData["DeleteSuccess"]
+    </div>
+}
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.DateReservation)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Status)
+            </th>
+            <th>
+                 
+                @Html.DisplayNameFor(model => model.Student)
+                First_Name
+            </th>
+            <th>
+                 
+                @Html.DisplayNameFor(model => model.Student)
+                Last_Name
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Menu)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.PresenceConfirmed)
+            </th>
+           
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.DateReservation)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Status)
+            </td>
+            <td>
+                    @Html.DisplayFor(modelItem => item.Student.Nom)
+            </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Student.Prenom)
+                </td>
+           
+            <td>
+                    @Html.DisplayFor(modelItem => item.Menu.DateMenu)
+            </td>
+                <td>
+                    @if (item.PresenceConfirmed)
+                    {
+                        <span>Confirmed</span>
+                    }
+                    else
+                    {
+                        <span>Not Confirmed</span>
+                    }
+                </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.ReservationId">Edit</a> |
+                <a asp-action="Details" asp-route-id="@item.ReservationId">Details</a> |
+                <a asp-action="Delete" asp-route-id="@item.ReservationId">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

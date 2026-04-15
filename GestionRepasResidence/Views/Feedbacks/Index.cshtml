@@ -1,0 +1,52 @@
+﻿@model IEnumerable<GestionRepasResidence.Models.Feedback>
+
+@{
+    ViewData["Title"] = "Feedback List";
+}
+
+<h1>Feedback List</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Commentaire)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.DateFeedback)
+            </th>
+            <th>
+                Student
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Commentaire)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.DateFeedback)
+                </td>
+                <td>
+                    @item.Student?.Nom @item.Student?.Prenom
+                </td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.FeedbackId">Edit</a> |
+                    <a asp-action="Details" asp-route-id="@item.FeedbackId">Details</a> |
+                    <a asp-action="Delete" asp-route-id="@item.FeedbackId">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+<div class="mt-4">
+    <a class="btn btn-outline-secondary" asp-controller="Student" asp-action="Index">Back to Student Space</a>
+</div>

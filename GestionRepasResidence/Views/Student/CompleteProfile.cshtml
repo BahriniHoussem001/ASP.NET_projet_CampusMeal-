@@ -1,0 +1,56 @@
+﻿@model GestionRepasResidence.Models.Student
+
+@{
+    ViewData["Title"] = "Complete Profile";
+}
+
+<div class="container mt-4">
+    <div class="mb-4">
+        <h1>Complete Your Profile</h1>
+        <p>Please complete your student information before using the student space.</p>
+    </div>
+
+    <div class="row">
+        <div class="col-md-6">
+            <form asp-action="CompleteProfile" method="post">
+                <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                <input type="hidden" asp-for="StudentId" />
+                <input type="hidden" asp-for="Email" />
+
+                <div class="form-group mb-3">
+                    <label asp-for="Nom" class="control-label">Last Name</label>
+                    <input asp-for="Nom" class="form-control" />
+                    <span asp-validation-for="Nom" class="text-danger"></span>
+                </div>
+
+                <div class="form-group mb-3">
+                    <label asp-for="Prenom" class="control-label">First Name</label>
+                    <input asp-for="Prenom" class="form-control" />
+                    <span asp-validation-for="Prenom" class="text-danger"></span>
+                </div>
+
+                <div class="form-group mb-3">
+                    <label asp-for="Email" class="control-label">Email</label>
+                    <input asp-for="Email" class="form-control" readonly />
+                </div>
+
+                <div class="form-group mb-3">
+                    <label asp-for="Chambre" class="control-label">Room</label>
+                    <input asp-for="Chambre" class="form-control" />
+                    <span asp-validation-for="Chambre" class="text-danger"></span>
+                </div>
+
+                <div class="form-group mt-3">
+                    <input type="submit" value="Save Profile" class="btn btn-campus" />
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

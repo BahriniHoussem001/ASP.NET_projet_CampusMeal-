@@ -1,0 +1,80 @@
+﻿@model IEnumerable<GestionRepasResidence.Models.Menu>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.DateMenu)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.CapaciteMax)
+            </th>
+            <th>
+                Reserved Places
+            </th>
+            <th>
+                Remaining Places
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Meal)
+            </th>
+            <th>
+                Status
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>
+                    @Html.DisplayFor(modelItem => item.DateMenu)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.CapaciteMax)
+                </td>
+                <td>
+                    @(item.Reservations != null ? item.Reservations.Count : 0)
+                </td>
+                <td>
+                    @(item.CapaciteMax - (item.Reservations != null ? item.Reservations.Count : 0))
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Meal.Name)
+                </td>
+                <td>
+                    @if (item.CapaciteMax - item.Reservations.Count > 0)
+                    {
+                        <span>Available</span>
+                    }
+                    else
+                    {
+                        <span>Full</span>
+                    }
+                </td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.MenuId">Edit</a> |
+                    <a asp-action="Details" asp-route-id="@item.MenuId">Details</a> |
+                    <a asp-action="Delete" asp-route-id="@item.MenuId">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+@if (TempData["DeleteError"] != null)
+{
+    <div class="alert alert-danger">
+        @TempData["DeleteError"]
+    </div>
+}

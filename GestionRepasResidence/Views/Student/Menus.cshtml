@@ -1,0 +1,48 @@
+﻿@model IEnumerable<GestionRepasResidence.Models.Menu>
+
+@{
+    ViewData["Title"] = "Student Menus";
+}
+
+<div class="container mt-4">
+    <div class="mb-4">
+        <h1>Student Menus</h1>
+        <p>Browse available menus and check remaining places.</p>
+    </div>
+
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Menu Date</th>
+                <th>Meal</th>
+                <th>Remaining Places</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                var reservedPlaces = item.Reservations != null ? item.Reservations.Count : 0;
+                var remainingPlaces = item.CapaciteMax - reservedPlaces;
+
+                <tr>
+                    <td>@item.DateMenu</td>
+                    <td>@item.Meal?.Name</td>
+                    <td>@remainingPlaces</td>
+                    <td>
+                        @if (remainingPlaces > 0)
+                        {
+                            <span>Available</span>
+                        }
+                        else
+                        {
+                            <span>Full</span>
+                        }
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <a class="btn btn-outline-secondary" asp-controller="Student" asp-action="Index">Back to Student Space</a>
+</div>

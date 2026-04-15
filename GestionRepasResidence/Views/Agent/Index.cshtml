@@ -1,0 +1,70 @@
+﻿@{
+    ViewData["Title"] = "Agent Space";
+}
+
+<div class="container mt-4">
+    <div class="text-center mb-5">
+        <h1 class="display-4">Agent Space</h1>
+        <p class="lead">Welcome to the operational area of the meal management system.</p>
+    </div>
+
+    <div class="mb-5">
+        <h3 class="mb-4">Agent Statistics</h3>
+
+        <div class="row">
+            <div class="col-md-6 col-lg-3 mb-3">
+                <div class="border rounded p-3 shadow-sm">
+                    <h5>Total Reservations</h5>
+                    <h2>@ViewData["TotalReservations"]</h2>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3 mb-3">
+                <div class="border rounded p-3 shadow-sm">
+                    <h5>Confirmed</h5>
+                    <h2>@ViewData["ConfirmedReservations"]</h2>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3 mb-3">
+                <div class="border rounded p-3 shadow-sm">
+                    <h5>Not Confirmed</h5>
+                    <h2>@ViewData["NotConfirmedReservations"]</h2>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3 mb-3">
+                <div class="border rounded p-3 shadow-sm">
+                    <h5>Total Menus</h5>
+                    <h2>@ViewData["TotalMenus"]</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="mb-5">
+        <h3 class="mb-4">Agent Modules</h3>
+
+        <div class="row">
+            <div class="col-md-6 mb-3">
+                <div class="border rounded p-3 shadow-sm">
+                    <h5>Reservations Follow-up</h5>
+                    <p>Check reservations and confirm student presence.</p>
+                    <a class="btn btn-campus" asp-controller="Agent" asp-action="Reservations">Open Reservations</a>
+                </div>
+            </div>
+
+            <div class="col-md-6 mb-3">
+                <div class="border rounded p-3 shadow-sm">
+                    <h5>Menu Status</h5>
+                    <p>View menu capacity, reserved places, and remaining places.</p>
+                    <a class="btn btn-campus" asp-controller="Agent" asp-action="Menus">Open Menus</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="mt-4">
+        <a class="btn btn-outline-secondary" asp-controller="Home" asp-action="Index">Back to Home</a>
+    </div>
+</div>

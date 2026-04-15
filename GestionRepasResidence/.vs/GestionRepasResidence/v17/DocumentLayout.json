@@ -1,0 +1,201 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Infoplus\\Desktop\\GestionRepasResidence\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{13BFF1C0-810F-44DF-B478-F82A18651F1A}|GestionRepasResidence.csproj|c:\\users\\infoplus\\desktop\\gestionrepasresidence\\views\\menus\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{13BFF1C0-810F-44DF-B478-F82A18651F1A}|GestionRepasResidence.csproj|solutionrelative:views\\menus\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13BFF1C0-810F-44DF-B478-F82A18651F1A}|GestionRepasResidence.csproj|c:\\users\\infoplus\\desktop\\gestionrepasresidence\\views\\meals\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{13BFF1C0-810F-44DF-B478-F82A18651F1A}|GestionRepasResidence.csproj|solutionrelative:views\\meals\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13BFF1C0-810F-44DF-B478-F82A18651F1A}|GestionRepasResidence.csproj|c:\\users\\infoplus\\desktop\\gestionrepasresidence\\controllers\\menuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13BFF1C0-810F-44DF-B478-F82A18651F1A}|GestionRepasResidence.csproj|solutionrelative:controllers\\menuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13BFF1C0-810F-44DF-B478-F82A18651F1A}|GestionRepasResidence.csproj|c:\\users\\infoplus\\desktop\\gestionrepasresidence\\controllers\\mealscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13BFF1C0-810F-44DF-B478-F82A18651F1A}|GestionRepasResidence.csproj|solutionrelative:controllers\\mealscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13BFF1C0-810F-44DF-B478-F82A18651F1A}|GestionRepasResidence.csproj|c:\\users\\infoplus\\desktop\\gestionrepasresidence\\controllers\\feedbackscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13BFF1C0-810F-44DF-B478-F82A18651F1A}|GestionRepasResidence.csproj|solutionrelative:controllers\\feedbackscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13BFF1C0-810F-44DF-B478-F82A18651F1A}|GestionRepasResidence.csproj|c:\\users\\infoplus\\desktop\\gestionrepasresidence\\views\\feedbacks\\adminindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{13BFF1C0-810F-44DF-B478-F82A18651F1A}|GestionRepasResidence.csproj|solutionrelative:views\\feedbacks\\adminindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13BFF1C0-810F-44DF-B478-F82A18651F1A}|GestionRepasResidence.csproj|c:\\users\\infoplus\\desktop\\gestionrepasresidence\\views\\feedbacks\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{13BFF1C0-810F-44DF-B478-F82A18651F1A}|GestionRepasResidence.csproj|solutionrelative:views\\feedbacks\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13BFF1C0-810F-44DF-B478-F82A18651F1A}|GestionRepasResidence.csproj|c:\\users\\infoplus\\desktop\\gestionrepasresidence\\views\\students\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{13BFF1C0-810F-44DF-B478-F82A18651F1A}|GestionRepasResidence.csproj|solutionrelative:views\\students\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13BFF1C0-810F-44DF-B478-F82A18651F1A}|GestionRepasResidence.csproj|c:\\users\\infoplus\\desktop\\gestionrepasresidence\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{13BFF1C0-810F-44DF-B478-F82A18651F1A}|GestionRepasResidence.csproj|solutionrelative:views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13BFF1C0-810F-44DF-B478-F82A18651F1A}|GestionRepasResidence.csproj|c:\\users\\infoplus\\desktop\\gestionrepasresidence\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{13BFF1C0-810F-44DF-B478-F82A18651F1A}|GestionRepasResidence.csproj|solutionrelative:views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Infoplus\\Desktop\\GestionRepasResidence\\Views\\Menus\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Menus\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Infoplus\\Desktop\\GestionRepasResidence\\Views\\Menus\\Create.cshtml",
+              "RelativeToolTip": "Views\\Menus\\Create.cshtml",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwDMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-31T17:25:57.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MenusController.cs",
+              "DocumentMoniker": "C:\\Users\\Infoplus\\Desktop\\GestionRepasResidence\\Controllers\\MenusController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MenusController.cs",
+              "ToolTip": "C:\\Users\\Infoplus\\Desktop\\GestionRepasResidence\\Controllers\\MenusController.cs",
+              "RelativeToolTip": "Controllers\\MenusController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T17:25:20.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Infoplus\\Desktop\\GestionRepasResidence\\Views\\Meals\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Meals\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Infoplus\\Desktop\\GestionRepasResidence\\Views\\Meals\\Create.cshtml",
+              "RelativeToolTip": "Views\\Meals\\Create.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-31T17:24:48.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MealsController.cs",
+              "DocumentMoniker": "C:\\Users\\Infoplus\\Desktop\\GestionRepasResidence\\Controllers\\MealsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MealsController.cs",
+              "ToolTip": "C:\\Users\\Infoplus\\Desktop\\GestionRepasResidence\\Controllers\\MealsController.cs",
+              "RelativeToolTip": "Controllers\\MealsController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowFAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T17:20:32.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminIndex.cshtml",
+              "DocumentMoniker": "C:\\Users\\Infoplus\\Desktop\\GestionRepasResidence\\Views\\Feedbacks\\AdminIndex.cshtml",
+              "RelativeDocumentMoniker": "Views\\Feedbacks\\AdminIndex.cshtml",
+              "ToolTip": "C:\\Users\\Infoplus\\Desktop\\GestionRepasResidence\\Views\\Feedbacks\\AdminIndex.cshtml",
+              "RelativeToolTip": "Views\\Feedbacks\\AdminIndex.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAC0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-30T21:25:50.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Infoplus\\Desktop\\GestionRepasResidence\\Views\\Feedbacks\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Feedbacks\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Infoplus\\Desktop\\GestionRepasResidence\\Views\\Feedbacks\\Index.cshtml",
+              "RelativeToolTip": "Views\\Feedbacks\\Index.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADIAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-30T21:25:44.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Infoplus\\Desktop\\GestionRepasResidence\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Infoplus\\Desktop\\GestionRepasResidence\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAAAGYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-30T21:24:09.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FeedbacksController.cs",
+              "DocumentMoniker": "C:\\Users\\Infoplus\\Desktop\\GestionRepasResidence\\Controllers\\FeedbacksController.cs",
+              "RelativeDocumentMoniker": "Controllers\\FeedbacksController.cs",
+              "ToolTip": "C:\\Users\\Infoplus\\Desktop\\GestionRepasResidence\\Controllers\\FeedbacksController.cs",
+              "RelativeToolTip": "Controllers\\FeedbacksController.cs",
+              "ViewState": "AgIAALkAAAAAAAAAAAAkwL4AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T21:19:34.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Infoplus\\Desktop\\GestionRepasResidence\\Views\\Student\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Student\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Infoplus\\Desktop\\GestionRepasResidence\\Views\\Student\\Index.cshtml",
+              "RelativeToolTip": "Views\\Student\\Index.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAvwE0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-30T19:48:21.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Infoplus\\Desktop\\GestionRepasResidence\\Views\\Students\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Students\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Infoplus\\Desktop\\GestionRepasResidence\\Views\\Students\\Index.cshtml",
+              "RelativeToolTip": "Views\\Students\\Index.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-30T19:47:33.671Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

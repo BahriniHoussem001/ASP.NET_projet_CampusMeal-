@@ -1,0 +1,53 @@
+﻿@model IEnumerable<GestionRepasResidence.Models.Reservation>
+
+@{
+    ViewData["Title"] = "Agent Reservations";
+}
+
+<div class="container mt-4">
+    <div class="mb-4">
+        <h1>Agent Reservations</h1>
+        <p>Operational follow-up of reservations and presence confirmation.</p>
+    </div>
+
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Reservation Date</th>
+                <th>Student Last Name</th>
+                <th>Student First Name</th>
+                <th>Menu Date</th>
+                <th>Presence Confirmed</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.DateReservation</td>
+                    <td>@item.Student?.Nom</td>
+                    <td>@item.Student?.Prenom</td>
+                    <td>@item.Menu?.DateMenu</td>
+                    <td>
+                        @if (item.PresenceConfirmed)
+                        {
+                            <span>Confirmed</span>
+                        }
+                        else
+                        {
+                            <span>Not Confirmed</span>
+                        }
+                    </td>
+                    <td>
+                        <a class="btn btn-campus btn-sm" asp-controller="Agent" asp-action="ConfirmPresence" asp-route-id="@item.ReservationId">
+                            Confirm / Update
+                        </a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <a class="btn btn-outline-secondary" asp-controller="Agent" asp-action="Index">Back to Agent Space</a>
+</div>

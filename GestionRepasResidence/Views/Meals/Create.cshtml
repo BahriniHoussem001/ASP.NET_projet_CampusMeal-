@@ -1,0 +1,61 @@
+﻿@model GestionRepasResidence.Models.Meal
+
+@{
+    ViewData["Title"] = "Create Meal";
+}
+
+<h1>Create Meal</h1>
+
+<h4>Meal</h4>
+<hr />
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="Create" method="post">
+            <input type="hidden" name="returnUrl" value="@ViewBag.ReturnUrl" />
+
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Name" class="control-label"></label>
+                <input asp-for="Name" class="form-control" />
+                <span asp-validation-for="Name" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Description" class="control-label"></label>
+                <input asp-for="Description" class="form-control" />
+                <span asp-validation-for="Description" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="TypeRepas" class="control-label"></label>
+                <input asp-for="TypeRepas" class="form-control" />
+                <span asp-validation-for="TypeRepas" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3 form-check">
+                <input asp-for="Disponible" class="form-check-input" />
+                <label asp-for="Disponible" class="form-check-label">Available</label>
+                <span asp-validation-for="Disponible" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mt-3">
+                <input type="submit" value="Create Meal" class="btn btn-campus" />
+                @if (ViewBag.ReturnUrl != null)
+                {
+                    <a class="btn btn-outline-secondary" href="@ViewBag.ReturnUrl">Back</a>
+                }
+                else
+                {
+                    <a class="btn btn-outline-secondary" asp-action="Index">Back to List</a>
+                }
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}
